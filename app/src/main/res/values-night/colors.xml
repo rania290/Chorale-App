@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Palette nuit (tons bruns atténués) -->
+    <color name="primary">#693F26</color>
+    <color name="primary_dark">#3B2415</color>
+    <color name="primary_light">#A26F25</color>
+    <color name="accent">#A26F25</color>
+    <color name="accent_dark">#3B2415</color>
+    <color name="accent_light">#5A3A23</color>
+    <color name="secondary_light">#3B2415</color>
+    <color name="secondary">#A26F25</color>
+
+    <!-- Surfaces sombres -->
+    <color name="background_dark">#2A1A10</color>
+    <color name="surface_dark">#3B2415</color>
+    <color name="surface_variant">#5A3A23</color>
+    <color name="on_surface_dark">#ECD8B1</color>
+    <color name="on_surface_variant_dark">#D5C2A5</color>
+    <color name="text_secondary_dark">#D5C2A5</color>
+    <color name="border_dark">#5A3A23</color>
+    <color name="info">#5A3A23</color>
+
+    <!-- Gradients nuit -->
+    <color name="gradient_start">#3B2415</color>
+    <color name="gradient_end">#693F26</color>
+    <color name="gradient_secondary_start">#5A3A23</color>
+    <color name="gradient_secondary_end">#3B2415</color>
+
+    <color name="transparent">#00000000</color>
+</resources>

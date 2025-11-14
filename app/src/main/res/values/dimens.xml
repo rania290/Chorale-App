@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dimensions pour l'espacement -->
+    <dimen name="spacing_xs">4dp</dimen>
+    <dimen name="spacing_sm">8dp</dimen>
+    <dimen name="spacing_md">16dp</dimen>
+    <dimen name="spacing_lg">20dp</dimen>
+    <dimen name="spacing_xl">24dp</dimen>
+    <dimen name="spacing_xxl">32dp</dimen>
+    <dimen name="spacing_xxxl">48dp</dimen>
+    
+    <!-- Dimensions pour les marges -->
+    <dimen name="margin_xs">4dp</dimen>
+    <dimen name="margin_sm">8dp</dimen>
+    <dimen name="margin_md">12dp</dimen>
+    <dimen name="margin_lg">16dp</dimen>
+    <dimen name="margin_xl">20dp</dimen>
+    <dimen name="margin_xxl">24dp</dimen>
+    <dimen name="margin_xxxl">32dp</dimen>
+    
+    <!-- Dimensions pour le padding -->
+    <dimen name="padding_xs">4dp</dimen>
+    <dimen name="padding_sm">8dp</dimen>
+    <dimen name="padding_md">12dp</dimen>
+    <dimen name="padding_lg">16dp</dimen>
+    <dimen name="padding_xl">20dp</dimen>
+    <dimen name="padding_xxl">24dp</dimen>
+    <dimen name="padding_xxxl">32dp</dimen>
+    
+    <!-- Dimensions pour les rayons de coin -->
+    <dimen name="corner_radius_sm">8dp</dimen>
+    <dimen name="corner_radius_md">12dp</dimen>
+    <dimen name="corner_radius_lg">16dp</dimen>
+    <dimen name="corner_radius_xl">20dp</dimen>
+    <dimen name="corner_radius_xxl">24dp</dimen>
+    <dimen name="corner_radius_xxxl">28dp</dimen>
+    
+    <!-- Dimensions pour les élévations -->
+    <dimen name="elevation_sm">2dp</dimen>
+    <dimen name="elevation_md">4dp</dimen>
+    <dimen name="elevation_lg">8dp</dimen>
+    <dimen name="elevation_xl">12dp</dimen>
+    <dimen name="elevation_xxl">16dp</dimen>
+    <dimen name="elevation_xxxl">20dp</dimen>
+    
+    <!-- Dimensions pour les tailles d'icônes -->
+    <dimen name="icon_size_xs">16dp</dimen>
+    <dimen name="icon_size_sm">24dp</dimen>
+    <dimen name="icon_size_md">32dp</dimen>
+    <dimen name="icon_size_lg">48dp</dimen>
+    <dimen name="icon_size_xl">64dp</dimen>
+    <dimen name="icon_size_xxl">80dp</dimen>
+    
+    <!-- Dimensions pour les tailles d'avatars -->
+    <dimen name="avatar_size_sm">32dp</dimen>
+    <dimen name="avatar_size_md">48dp</dimen>
+    <dimen name="avatar_size_lg">56dp</dimen>
+    <dimen name="avatar_size_xl">80dp</dimen>
+    <dimen name="avatar_size_xxl">120dp</dimen>
+    
+    <!-- Dimensions pour les hauteurs de composants -->
+    <dimen name="button_height_sm">40dp</dimen>
+    <dimen name="button_height_md">48dp</dimen>
+    <dimen name="button_height_lg">56dp</dimen>
+    <dimen name="button_height_xl">64dp</dimen>
+    
+    <dimen name="input_height_sm">40dp</dimen>
+    <dimen name="input_height_md">48dp</dimen>
+    <dimen name="input_height_lg">56dp</dimen>
+    
+    <dimen name="toolbar_height">56dp</dimen>
+    <dimen name="bottom_nav_height">56dp</dimen>
+    
+    <!-- Dimensions pour les tailles de texte -->
+    <dimen name="text_size_caption">12sp</dimen>
+    <dimen name="text_size_body_sm">14sp</dimen>
+    <dimen name="text_size_body_md">16sp</dimen>
+    <dimen name="text_size_body_lg">18sp</dimen>
+    <dimen name="text_size_subtitle">20sp</dimen>
+    <dimen name="text_size_title">24sp</dimen>
+    <dimen name="text_size_headline">28sp</dimen>
+    <dimen name="text_size_display">32sp</dimen>
+    
+    <!-- Dimensions pour les largeurs de bordure -->
+    <dimen name="border_width_sm">1dp</dimen>
+    <dimen name="border_width_md">2dp</dimen>
+    <dimen name="border_width_lg">3dp</dimen>
+    
+    <!-- Dimensions pour les espacements de ligne -->
+    <dimen name="line_height_sm">1.2</dimen>
+    <dimen name="line_height_md">1.4</dimen>
+    <dimen name="line_height_lg">1.6</dimen>
+    
+    <!-- Dimensions pour les espacements de lettre -->
+    <dimen name="letter_spacing_sm">0.01</dimen>
+    <dimen name="letter_spacing_md">0.02</dimen>
+    <dimen name="letter_spacing_lg">0.04</dimen>
+</resources>
+

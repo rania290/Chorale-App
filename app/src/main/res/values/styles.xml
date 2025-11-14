@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Styles pour les composants avancés -->
+    
+    <!-- Style pour les cartes avec dégradé -->
+    <style name="Widget.Singclub.CardView.GradientBackground" parent="Widget.Singclub.CardView">
+        <item name="cardBackgroundColor">@color/transparent</item>
+        <item name="android:background">@drawable/card_gradient</item>
+        <item name="cardElevation">16dp</item>
+        <item name="cardCornerRadius">24dp</item>
+    </style>
+    
+    <!-- Style pour les boutons avec dégradé -->
+    <style name="Widget.Singclub.Button.Gradient" parent="Widget.Singclub.Button">
+        <item name="android:background">@drawable/button_gradient</item>
+        <item name="backgroundTint">@null</item>
+        <item name="android:elevation">12dp</item>
+    </style>
+    
+    <!-- Style pour les boutons flottants -->
+    <style name="Widget.Singclub.FloatingActionButton" parent="Widget.MaterialComponents.FloatingActionButton">
+        <item name="backgroundTint">@color/primary</item>
+        <item name="tint">@color/white</item>
+        <item name="elevation">12dp</item>
+        <item name="pressedTranslationZ">16dp</item>
+    </style>
+    
+    <!-- Style pour les cartes de statistiques -->
+    <style name="Widget.Singclub.CardView.Stats" parent="Widget.Singclub.CardView">
+        <item name="cardBackgroundColor">@color/transparent</item>
+        <item name="android:background">@drawable/card_gradient</item>
+        <item name="cardElevation">20dp</item>
+        <item name="cardCornerRadius">28dp</item>
+        <item name="android:padding">24dp</item>
+    </style>
+    
+    <!-- Style pour les boutons d'action rapide -->
+    <style name="Widget.Singclub.Button.QuickAction" parent="Widget.Singclub.Button">
+        <item name="android:minHeight">56dp</item>
+        <item name="android:minWidth">56dp</item>
+        <item name="cornerRadius">28dp</item>
+        <item name="android:elevation">12dp</item>
+        <item name="android:padding">16dp</item>
+    </style>
+    
+    <!-- Style pour les cartes de profil -->
+    <style name="Widget.Singclub.CardView.Profile" parent="Widget.Singclub.CardView">
+        <item name="cardElevation">16dp</item>
+        <item name="cardCornerRadius">24dp</item>
+        <item name="cardBackgroundColor">@color/surface</item>
+        <item name="strokeColor">@color/primary_light</item>
+        <item name="strokeWidth">2dp</item>
+    </style>
+</resources>

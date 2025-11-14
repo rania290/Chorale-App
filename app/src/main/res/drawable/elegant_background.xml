@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Fond de base -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="135"
+                android:startColor="@color/background"
+                android:endColor="@color/surface"
+                android:type="linear" />
+        </shape>
+    </item>
+    
+    <!-- Motif subtil -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="45"
+                android:startColor="#10000000"
+                android:centerColor="#00000000"
+                android:endColor="#10000000"
+                android:type="linear" />
+        </shape>
+    </item>
+</layer-list> 

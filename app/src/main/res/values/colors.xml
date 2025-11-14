@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Palette principale (brun/beige) -->
+    <color name="primary">#A26F25</color>         <!-- Marron doré principal -->
+    <color name="primary_dark">#693F26</color>    <!-- Brun foncé -->
+    <color name="primary_light">#D5C2A5</color>   <!-- Beige moyen -->
+    <color name="accent">#693F26</color>          <!-- Accent brun -->
+    <color name="accent_dark">#3B2415</color>     <!-- Accent brun très foncé -->
+    <color name="accent_light">#D5C2A5</color>    <!-- Accent clair pour fonds ovales -->
+    <color name="secondary_light">#ECD8B1</color>  <!-- Secondaire clair pour fonds ovales -->
+    <color name="secondary">#A26F25</color>       <!-- Couleur secondaire principale -->
+
+    <!-- Couleurs neutres -->
+    <color name="background">#ECD8B1</color>      <!-- Beige clair (fond) -->
+    <color name="surface">#D5C2A5</color>         <!-- Beige moyen (surfaces) -->
+    <color name="surface_variant">#E3D3BB</color>  <!-- Variante de surface -->
+    <color name="text_primary">#3B2415</color>    <!-- Texte principal foncé -->
+    <color name="text_secondary">#693F26</color>  <!-- Texte secondaire brun -->
+    <color name="on_surface">#3B2415</color>
+    <color name="on_surface_variant">#693F26</color>
+
+    <!-- Couleurs d'état -->
+    <color name="success">#4CAF50</color>
+    <color name="error">#B00020</color>
+    <color name="warning">#FFC107</color>
+    <color name="info">#D5C2A5</color>
+
+    <!-- Couleurs additionnelles utilisées par les styles/drawables -->
+    <color name="gradient_start">#693F26</color>
+    <color name="gradient_end">#A26F25</color>
+    <color name="gradient_secondary_start">#D5C2A5</color>
+    <color name="gradient_secondary_end">#ECD8B1</color>
+    <color name="border_light">#E0D3BD</color>
+    <color name="transparent">#00000000</color>
+
+    <!-- Couleurs système Android -->
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="background_color">#ECD8B1</color>
+</resources>

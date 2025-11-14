@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme for night mode. -->
+    <style name="Theme.Singclub" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Couleurs primaires -->
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant">@color/primary_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        
+        <!-- Couleurs secondaires -->
+        <item name="colorSecondary">@color/accent</item>
+        <item name="colorSecondaryVariant">@color/accent_dark</item>
+        <item name="colorOnSecondary">@color/white</item>
+        
+        <!-- Couleurs de surface pour le mode sombre -->
+        <item name="android:colorBackground">@color/background_dark</item>
+        <item name="colorSurface">@color/surface_dark</item>
+        <item name="colorOnSurface">@color/on_surface_dark</item>
+        <item name="colorOnSurfaceVariant">@color/on_surface_variant_dark</item>
+        
+        <!-- Couleurs d'erreur -->
+        <item name="colorError">@color/error</item>
+        <item name="colorOnError">@color/white</item>
+        
+        <!-- Statut et navigation -->
+        <item name="android:statusBarColor">@color/primary_dark</item>
+        <item name="android:navigationBarColor">@color/primary_dark</item>
+        <item name="android:windowLightStatusBar">false</item>
+        
+        <!-- Style des composants -->
+        <item name="materialButtonStyle">@style/Widget.Singclub.Button</item>
+        <item name="materialCardViewStyle">@style/Widget.Singclub.CardView.Dark</item>
+        <item name="toolbarStyle">@style/Widget.Singclub.Toolbar</item>
+        <item name="textInputStyle">@style/Widget.Singclub.TextInputLayout.Dark</item>
+        
+        <!-- Animations et transitions -->
+        <item name="android:windowActivityTransitions">true</item>
+        <item name="android:windowEnterTransition">@android:transition/fade</item>
+        <item name="android:windowExitTransition">@android:transition/fade</item>
+    </style>
+
+    <!-- Style des cartes pour le mode sombre -->
+    <style name="Widget.Singclub.CardView.Dark" parent="Widget.Singclub.CardView">
+        <item name="cardBackgroundColor">@color/surface_dark</item>
+        <item name="strokeColor">@color/border_dark</item>
+        <item name="cardElevation">8dp</item>
+    </style>
+
+    <!-- Style des champs de texte pour le mode sombre -->
+    <style name="Widget.Singclub.TextInputLayout.Dark" parent="Widget.Singclub.TextInputLayout">
+        <item name="boxStrokeColor">@color/primary</item>
+        <item name="hintTextColor">@color/primary</item>
+        <item name="android:textColorHint">@color/text_secondary_dark</item>
+    </style>
+</resources>
